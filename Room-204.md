@@ -1,0 +1,3 @@
+- In Fall 2018 Agrippa lived here. 
+- The walls are eggshell white. 
+- There are 2 desks.
