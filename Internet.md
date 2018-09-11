@@ -1,5 +1,5 @@
 Von Cramm gets wireless internet from Cornell.
-In the past, we got cable from some local provider. [Do we *still* pay for that?]
+In the past, we got cable from Spectrum. As of Spring 2018, we no longer pay for cable. Spectrum still sends us advertisements multiple times a week.
 
 ## Ethernet
 All rooms in Von Cramm have two ethernet ports which are hooked up to routers on the second floor. At time of writing, these routers are turned on, but appear to be connected to no service-providing modem. 
