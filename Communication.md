@@ -1,5 +1,5 @@
 # Email
-We have two list servs; one for house members, and one for mealplanners. There may also be an officer listserv.
+We have two list servs; one for house members, and one for mealplanners. There is also an officer list serve mostly used for inquiries about housing.
 
 # Messaging
 Fall 2018: We voted to use [[Slack]]
