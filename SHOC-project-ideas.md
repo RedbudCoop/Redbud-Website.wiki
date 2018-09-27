@@ -9,23 +9,32 @@ I won’t be able to put all of these ideas into practice, but I think it’s go
 ### **Ideas I will most likely implement:**
 
 * **Fighting against the necessity of the .5 million dollar roof fee in 2050**
+
 -- it would be awesome if we could save .5 million dollars to spend on better causes than a roof.
 
 -- i will talk to people at the university to see if/how we can get out of this
+
 -- possible recourses: a) get the city to revoke our designation as a historic house so we can buy a cheaper kind of roofing. b) look into buying a new house
 
-Waste signage around the house
--I will implement signs for trash recycling and compost, and do a waste audit a few weeks after deployment to see if there is still confusion about what goes where.
+* **Waste signage around the house**
 
-Compost management - Katie’s HIP
--how can we better manage our compost pile? What does the university’s compost program look like? Is the soil being used for anything? Should we continue to maintain our own pile, or participate in the new dorm compost program (pros and cons of both strategies)? If we continue with our own pile, how can we use the soil, or can we give it to others to use? Do we want to use the soil, or is it enough to prevent organic matter from entering landfills?
--What is the actual benefit/impact of having a compost pile, i.e. what are the benefits of preventing organic matter from going to landfills? Is it worth it for us to maintain a pile if we dont use the soil? Is it worth it for us to maintain a pile even if we do use the soil or give it away?
--we are currently waiting to hear from Kimberly Anderson, who is in charge of the new dorm compost program, for more details about this program and a possible compost audit for our pile.
+-- I will implement signs for trash recycling and compost, and do a waste audit a few weeks after deployment to see if there is still confusion about what goes where.
 
-Reduce water / energy use as feasible
--water/energy audit: Kimberly Anderson has information about free audits. I will start emailing other people about this, since I haven’t heard from her. Depending on how detailed the audits are, I will construct an action plan accordingly.
--I encouraged people to adopt a mass dish-washing method to use less water. I might look into ways to make this method more easily adoptable/memorable.
--I am looking into water saving faucet heads for our sinks. Questions regarding this: cost (purchasing, installation), effectiveness at cleaning dishes (maybe try to get ppl to use sprayer head more often?)
+* **Compost management - Katie’s HIP**
+
+-- how can we better manage our compost pile? What does the university’s compost program look like? Is the soil being used for anything? Should we continue to maintain our own pile, or participate in the new dorm compost program (pros and cons of both strategies)? If we continue with our own pile, how can we use the soil, or can we give it to others to use? Do we want to use the soil, or is it enough to prevent organic matter from entering landfills?
+
+-- What is the actual benefit/impact of having a compost pile, i.e. what are the benefits of preventing organic matter from going to landfills? Is it worth it for us to maintain a pile if we dont use the soil? Is it worth it for us to maintain a pile even if we do use the soil or give it away?
+
+-- we are currently waiting to hear from Kimberly Anderson, who is in charge of the new dorm compost program, for more details about this program and a possible compost audit for our pile.
+
+* **Reduce water / energy use as feasible**
+
+-- water/energy audit: Kimberly Anderson has information about free audits. I will start emailing other people about this, since I haven’t heard from her. Depending on how detailed the audits are, I will construct an action plan accordingly.
+
+-- I encouraged people to adopt a mass dish-washing method to use less water. I might look into ways to make this method more easily adoptable/memorable.
+
+-- I am looking into water saving faucet heads for our sinks. Questions regarding this: cost (purchasing, installation), effectiveness at cleaning dishes (maybe try to get ppl to use sprayer head more often?)
 
 * **Updating cookware/kitchen to be more health conscious**
 
@@ -43,7 +52,7 @@ Reduce water / energy use as feasible
 
 -- i would hopefully be able to prescribe a fix, depending on the pollution level (eg. air filtering plants, air filter)
 
->Are there differences in ambient VOCs/air pollutants in front of house vs in back?
+-- Are there differences in ambient VOCs/air pollutants in front of house vs in back?
 
 ### **Ideas I might implement:**
 
@@ -64,8 +73,11 @@ Reduce water / energy use as feasible
 --ocean (micro)plastics is a topic I am personally passionate about. This ball is 35 bucks, goes in your washing machine, and collects the ambient microfibers that come off of your clothes when you wash them. Synthetic microfibers make up about 70% of all ocean plastics. 
 
 --I would love to get two of these for our washing machines but i understand if ppl arent jazzed about it since there isn’t a huge body of research out there about the effects of microplastics on our bodies (we ingest microplastics by eating fish), and interest in this topic is pretty niche. 
-Other Ideas:
-Chemical dumping in the backyard
+
+
+### **Other Ideas:**
+
+* **Chemical dumping in the backyard**
 
 -- when we dump mop water in the backyard, do the chemicals go into our watershed? What are the impacts of this?
 
