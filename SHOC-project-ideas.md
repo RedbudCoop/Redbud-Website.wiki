@@ -8,10 +8,11 @@ I won’t be able to put all of these ideas into practice, but I think it’s go
 
 ### **Ideas I will most likely implement:**
 
-Fighting against the necessity of the .5 million dollar roof fee in 2050
--it would be awesome if we could save .5 million dollars to spend on better causes than a roof.
--i will talk to people at the university to see if/how we can get out of this
--possible recourses: a) get the city to revoke our designation as a historic house so we can buy a cheaper kind of roofing. b) look into buying a new house
+* **Fighting against the necessity of the .5 million dollar roof fee in 2050**
+-- it would be awesome if we could save .5 million dollars to spend on better causes than a roof.
+
+-- i will talk to people at the university to see if/how we can get out of this
+-- possible recourses: a) get the city to revoke our designation as a historic house so we can buy a cheaper kind of roofing. b) look into buying a new house
 
 Waste signage around the house
 -I will implement signs for trash recycling and compost, and do a waste audit a few weeks after deployment to see if there is still confusion about what goes where.
