@@ -2,7 +2,7 @@
 Document philosophy: 
 	My goals this semester are to cultivate our house as an institution that improves Crammie health and wellbeing, as well as to mitigate house waste in all meanings of the word (eg. water, electricity, food, time, money). 
 
-I won’t be able to put all of these ideas into practice, but I think it’s good to collect everyone’s ideas in one place so future SHOCs/Crammies can consider them.
+I won’t be able to put all of these ideas into practice, but I think it’s good to collect everyone’s ideas in one place so future SHOCs/Crammies can consider them. I am more than happy to hear living space/house culture related health concerns, so please send them my way if you have any.
 
    -----------------------------------------------------------------------------------------------------------
 
@@ -40,9 +40,7 @@ I won’t be able to put all of these ideas into practice, but I think it’s go
 
 -- I’ve worked with the stewards to buy more nonstick pans that don’t have the coating peeling off on the inside. 
 
--- I will throw out pans that have peeling coating (maybe consult with stewards before I throw them away)
-
--- IF YOU HAVE ANY CONCERNS ABOUT HEALTH IN OUR KITCHEN, PLEASE LEAVE THEM HERE, I WANT TO HEAR THEM. 
+-- I will throw out pans that have peeling coating (maybe consult with stewards before I throw them away) 
 
 * **Indoor air quality assessment and actions**
 
@@ -83,7 +81,7 @@ I won’t be able to put all of these ideas into practice, but I think it’s go
 
 * **Food waste**
 
--- please put ideas here if you have any. We haven’t actually had that much waste this semester as compared to past semesters
+-- We haven’t actually had that much waste this semester as compared to past semesters
 
 -- in the past a house member has driven excess food each weekend to the Friendship Donations Network
 
