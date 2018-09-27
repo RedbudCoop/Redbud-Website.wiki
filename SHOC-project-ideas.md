@@ -2,7 +2,9 @@
 Document philosophy: 
 	My goals this semester are to cultivate our house as an institution that improves Crammie health and wellbeing, as well as to mitigate house waste in all meanings of the word (eg. water, electricity, food, time, money). 
 
-I won’t be able to put all of these ideas into practice, but I think it’s good to collect everyone’s ideas in one place so future SHOCs/Crammies can consider them. I am more than happy to hear living space/house culture related health concerns, so please send them my way if you have any.
+I am more than happy to hear living space/house culture related health concerns, so please send them my way if you have any.
+
+I won’t be able to put all of these ideas into practice, but I think it’s good to collect everyone’s ideas in one place so future SHOCs/Crammies can consider them. 
 
    -----------------------------------------------------------------------------------------------------------
 
